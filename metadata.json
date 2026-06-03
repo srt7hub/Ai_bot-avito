@@ -1,0 +1,6 @@
+{
+  "name": "AI Admin Premium Landing",
+  "description": "A premium SaaS landing page for an AI administrator service for short-term rental owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
