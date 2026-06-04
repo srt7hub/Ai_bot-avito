@@ -35,7 +35,7 @@ export function Problem() {
         <FadeIn>
           <div className="max-w-3xl">
             <h2 className="text-[48px] md:text-[56px] leading-[1.05] font-semibold tracking-tight text-text-primary">
-              Посуточный бизнес никогда не отпускает.
+              Посуточный бизнес никогда не отпускает?
             </h2>
           </div>
         </FadeIn>

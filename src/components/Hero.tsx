@@ -22,7 +22,7 @@ export function Hero() {
         <div className="flex flex-col justify-center pr-12 pb-12">
           <FadeIn>
             <div className="inline-flex items-center px-3 py-1 bg-surface-secondary border border-brand-blue-light rounded-full text-brand-blue text-xs font-semibold mb-6 uppercase tracking-wider">
-              Для владельцев квартир посуточно
+              Для владельцев посуточных квартир/апартаментов/домов/глемпингов
             </div>
             <h1 className="text-[40px] md:text-[56px] leading-[1.05] font-semibold tracking-tight mb-8 text-text-primary">
               Виртуальный администратор для посуточной аренды
@@ -40,12 +40,6 @@ export function Hero() {
                 className="px-8 py-4 bg-brand-blue text-white rounded-xl text-lg font-medium shadow-lg shadow-blue-200 hover:bg-[#2563EB] transition-colors"
               >
                 Посмотреть демо
-              </a>
-              <a
-                href="#how-it-works"
-                className="px-8 py-4 bg-white border border-border-subtle text-text-primary rounded-xl text-lg font-medium hover:bg-gray-50 transition-colors"
-              >
-                Узнать больше
               </a>
             </div>
             
@@ -81,20 +75,35 @@ export function Hero() {
             </div>
 
             <div className="flex flex-col gap-4">
-              <div className="self-start bg-[#F3F4F6] p-3 rounded-2xl rounded-tl-none text-xs leading-snug max-w-[80%] text-text-primary">
-                Добрый вечер! Мы поздно прилетаем в город, около 3 ночи. Возможно ли заселиться в это время? И как происходит передача ключей?
+              <div className="self-start flex flex-col items-start gap-0.5 max-w-[80%]">
+                <div className="bg-[#F3F4F6] p-3 rounded-2xl rounded-tl-none text-xs leading-snug text-text-primary">
+                  Добрый вечер! Мы поздно прилетаем в город, около 3 ночи. Возможно ли заселиться в это время? И как происходит передача ключей?
+                </div>
+                <span className="text-[10px] text-text-secondary px-1">02:28</span>
               </div>
-              <div className="self-end bg-brand-blue-light text-[#1e40af] p-3 rounded-2xl rounded-tr-none text-xs leading-snug max-w-[80%]">
-                Здравствуйте, Алексей! Да, конечно. У нас реализовано бесконтактное заселение 24/7.
+              <div className="self-end flex flex-col items-end gap-0.5 max-w-[80%]">
+                <div className="bg-brand-blue-light text-[#1e40af] p-3 rounded-2xl rounded-tr-none text-xs leading-snug">
+                  Здравствуйте, Алексей! Да, конечно. У нас реализовано бесконтактное заселение 24/7.
+                </div>
+                <span className="text-[10px] text-text-secondary px-1">02:28</span>
               </div>
-              <div className="self-end bg-brand-blue-light text-[#1e40af] p-3 rounded-2xl rounded-tr-none text-xs leading-snug max-w-[80%]">
-                За день до заезда вы получите подробную инструкцию и код от умного замка. Подтвердить бронирование?
+              <div className="self-end flex flex-col items-end gap-0.5 max-w-[80%]">
+                <div className="bg-brand-blue-light text-[#1e40af] p-3 rounded-2xl rounded-tr-none text-xs leading-snug">
+                  За день до заезда вы получите подробную инструкцию и код от умного замка. Подтвердить бронирование?
+                </div>
+                <span className="text-[10px] text-text-secondary px-1">02:29</span>
               </div>
-              <div className="self-start bg-[#F3F4F6] p-3 rounded-2xl rounded-tl-none text-xs leading-snug max-w-[80%] text-text-primary">
-                Супер, забронировал!
+              <div className="self-start flex flex-col items-start gap-0.5 max-w-[80%]">
+                <div className="bg-[#F3F4F6] p-3 rounded-2xl rounded-tl-none text-xs leading-snug text-text-primary">
+                  Супер, забронировал!
+                </div>
+                <span className="text-[10px] text-text-secondary px-1">02:30</span>
               </div>
-              <div className="self-end bg-brand-blue text-white p-3 rounded-2xl rounded-tr-none text-xs leading-snug font-medium shadow-md shadow-blue-100">
-                Отлично! Ваша бронь подтверждена. Код от замка и инструкция придут за час до заезда. Приятного отдыха! 🌙
+              <div className="self-end flex flex-col items-end gap-0.5 max-w-[80%]">
+                <div className="bg-brand-blue text-white p-3 rounded-2xl rounded-tr-none text-xs leading-snug font-medium shadow-md shadow-blue-100">
+                  Отлично! Ваша бронь подтверждена. Код от замка и инструкция придут за час до заезда. Приятного отдыха! 🌙
+                </div>
+                <span className="text-[10px] text-text-secondary px-1">02:30</span>
               </div>
             </div>
 
